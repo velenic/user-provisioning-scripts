@@ -1,3 +1,8 @@
+# Created by Brenden Sheehan for testing in the lab environment
+# 10/01/2025 - 10/09/2025
+# Assignment: New User Accounts Bash Script
+# Version 0.3
+
 #!/usr/bin/env bash
 #create_analyst_user.sh
 #Automates creation of an Analyst account per institution procedures.
