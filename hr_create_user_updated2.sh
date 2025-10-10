@@ -13,7 +13,7 @@ set -Eeuo pipefail
 IFS=$'\n\t'
 
 #Tunables (defaults / "environment" for the script)
-DEFAULT_PASS='welcome1'
+DEFAULT_PASS='W3lcome@2025!'
 DEFAULT_SHELL='/bin/bash'
 HR_GROUP='HR'
 ACCOUNTS_LIST='/scripts/userAccounts.txt'

@@ -6,14 +6,14 @@
 
 # Created by Brenden Sheehan for testing in the lab environment
 # 10/01/2025 - 10/09/2025
-# Assignment: New User Accounts Bash Script
+# Assignment: New User Accounts Bash Script: Analyst Script
 # Version 0.4
 
 set -Eeuo pipefail
 IFS=$'\n\t'
 
 #Tunables (defaults / "environment" for the script)
-DEFAULT_PASS='welcome1'
+DEFAULT_PASS='W3lcome@2025!'
 DEFAULT_SHELL='/bin/bash'
 ANALYST_GROUP='analyst'
 ACCOUNTS_LIST='/scripts/userAccounts.txt'
